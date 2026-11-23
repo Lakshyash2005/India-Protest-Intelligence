@@ -1,0 +1,15 @@
+year,shutdowns_sflc,shutdowns_accessnow,source_sflc,source_accessnow,note,shutdowns_dw_verified,with_protest_tag,with_state_violence_tag,with_public_violence_tag,with_religious_tag,with_political_event_tag
+2012,3.0,,SFLC.in tracker (DW extract of 24 March 2020; SFLC 2025 retrospective: 3 in 2012),,,3.0,1.0,0.0,0.0,1.0,2.0
+2013,5.0,,SFLC.in tracker (DW extract),,,5.0,2.0,2.0,2.0,0.0,2.0
+2014,6.0,,SFLC.in tracker (DW extract),,,6.0,2.0,1.0,1.0,0.0,3.0
+2015,14.0,,SFLC.in tracker (DW extract),,,14.0,9.0,2.0,5.0,6.0,7.0
+2016,31.0,56.0,SFLC.in tracker (DW extract),Access Now #KeepItOn 2016 (unverified in this session),,31.0,15.0,12.0,18.0,7.0,3.0
+2017,79.0,,SFLC.in tracker (DW extract),,,79.0,38.0,35.0,34.0,14.0,9.0
+2018,134.0,134.0,SFLC.in tracker (DW extract),Access Now #KeepItOn 2018 (unverified in this session),,134.0,55.0,66.0,62.0,41.0,32.0
+2019,106.0,121.0,SFLC.in tracker (DW extract),Access Now #KeepItOn 2019 (unverified in this session),,106.0,42.0,56.0,46.0,11.0,39.0
+2020,129.0,109.0,"SFLC.in tracker: reconciled from SFLC's own total of 848 shutdowns 2012-2024 minus the other years (2020+2021 = 237); press quoted 83 (mid-year), 115 and 129 at different dates",Access Now #KeepItOn 2020 (Hindustan Times 4 Mar 2021: India ordered most shutdowns in 2020),SFLC and Access Now count differently (Access Now 109). DW extract covers January to 16 March 2020 only.,7.0,3.0,2.0,5.0,0.0,4.0
+2021,108.0,106.0,SFLC.in tracker: 108 (also reported as 110 and 101 in press); 129+108 closes the 848 total for 2012-2024 exactly,Access Now #KeepItOn 2021 (unverified in this session),,,,,,,
+2022,77.0,84.0,SFLC.in 'Internet Shutdowns in India 2022' (sflc.in/internet-shutdowns-india-2022),Access Now #KeepItOn 2022 (Al Jazeera 28 Feb 2023: 84 of 187 worldwide),,,,,,,
+2023,96.0,116.0,SFLC.in Internet Shutdown Report 2023-24 (6841 hours),Access Now #KeepItOn 2023 (unverified in this session),,,,,,,
+2024,60.0,84.0,SFLC.in Internet Shutdown Report 2023-24 (3381 hours; Newslaundry 19 Feb 2025),Access Now #KeepItOn 2024 (unverified in this session),,,,,,,
+2025,,65.0,,Access Now #KeepItOn 2025 annual report (March 2026; Business Standard 31 Mar 2026: lowest since 2017),,,,,,,
